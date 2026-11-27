@@ -61,7 +61,7 @@ GitLab lists open-source experience and developer tools as nice-to-haves for bac
 
 [1] GitLab, "Backend Engineering Roles," *The GitLab Handbook*, n.d. [Online]. Available: https://handbook.gitlab.com/job-description-library/engineering/development/backend/. [Accessed Oct. 26, 2026].
 
-[2] [2] M. Kleppmann. *Designing Data-Intensive Applications*. (2017). Sebastopol, CA, USA: O'Reilly Media. [Print].
+[2] M. Kleppmann. *Designing Data-Intensive Applications*. (2017). Sebastopol, CA, USA: O'Reilly Media. [Print].
 
 [3] University of Washington Bothell, "Computing and Software Systems," *UW Course Descriptions*, n.d. [Online]. Available: https://www.washington.edu/students/crscatb/css.html. [Accessed Oct. 26, 2026].
 
