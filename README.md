@@ -37,7 +37,7 @@ Backend engineers work on the parts of an app users never see: the databases, th
 
 **Figure 1.** *Backend learning timeline from junior fall to senior spring, with recruiting season shaded*
  
-![Gantt-style timeline from junior fall to senior spring with three lanes: Courses, Projects, and Experience. Fall quarters are shaded as recruiting season. Arrows connect each elective to the project feature it enables, diamonds mark milestones like the service going live and two merged pull requests, and dashed bars show backup quarters for full classes.](images/figure1-timeline.png)
+![Gantt-style timeline from junior fall to senior spring with three lanes: Courses, Projects, and Experience. Fall quarters are shaded as recruiting season. Arrows connect each elective to the project feature it enables, diamonds mark milestones like the service going live and two merged pull requests, and dashed bars show backup quarters for full classes.](images/figure1-deploy-measure.png)
 
 ## Deploying and measuring a backend service
 
